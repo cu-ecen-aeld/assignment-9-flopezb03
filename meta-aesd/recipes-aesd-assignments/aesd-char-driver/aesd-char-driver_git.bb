@@ -16,7 +16,7 @@ SRC_URI = "git://git@github.com/cu-ecen-aeld/assignments-3-and-later-flopezb03;p
 
 # Modify these as desired
 PV = "1.0+git${SRCPV}"
-SRCREV = "1949e1bea4fb6ebf53bfff23dbf001def4a83289"
+SRCREV = "98344209b50c03494765d63d2a9aba5dde756623"
 
 S = "${WORKDIR}/git/aesd-char-driver"
 
